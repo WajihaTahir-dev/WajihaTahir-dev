@@ -10,13 +10,13 @@ I’m passionate about building user-friendly websites, improving search visibil
 
 I work across **SEO, WordPress, web development, and digital marketing**, combining technical knowledge with creative problem-solving to build and optimize websites.
 
-* 🔍 Search Engine Optimization
-* ⚙️ Technical SEO
-* 🌐 WordPress Development
-* 💻 Web Development
-* 📈 Digital Marketing
-* ✍️ SEO Content Optimization
-* ⚡ Website Performance Optimization
+- 🔍 Search Engine Optimization
+- ⚙️ Technical SEO
+- 🌐 WordPress Development
+- 💻 Web Development
+- 📈 Digital Marketing
+- ✍️ SEO Content Optimization
+- ⚡ Website Performance Optimization
 
 ---
 
@@ -31,37 +31,43 @@ I work across **SEO, WordPress, web development, and digital marketing**, combin
 
 ### 💻 Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript\&logoColor=black)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress\&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
 
 ---
 
 ## 🚀 What I Do
 
-* Build and optimize WordPress websites
-* Improve website search visibility
-* Perform technical and on-page SEO
-* Optimize website content and structure
-* Improve website speed and performance
-* Develop SEO-focused digital strategies
+- Build and optimize WordPress websites
+- Improve website search visibility
+- Perform technical and on-page SEO
+- Optimize website content and structure
+- Improve website speed and performance
+- Develop SEO-focused digital strategies
 
 ---
 
 ## 📂 Featured Projects
 
-### 🔎 SEO & Website Optimization
+### 🔎 SEO Portfolio
 
-Practical projects focused on technical SEO, on-page optimization, website performance, and search visibility.
+A collection of practical SEO projects covering technical SEO, on-page optimization, website performance, and search visibility.
 
-### 🌐 WordPress Website Projects
+🔗 [View SEO Portfolio](https://github.com/WajihaTahir-dev/wajiha-seo-portfolio)
 
-Responsive and user-friendly WordPress projects with a focus on SEO, performance, and usability.
+### 🌐 WordPress Website Project
 
-### 📈 Digital Marketing
+A responsive WordPress website project focused on SEO optimization, performance, usability, and user-friendly design.
 
-Projects focused on content optimization, online visibility, and digital growth strategies.
+🔗 [View WordPress Project](https://github.com/WajihaTahir-dev/wordpress-website-project)
+
+### 📊 SEO Website Audit
+
+A practical SEO audit project covering technical SEO, on-page optimization, website performance, and search visibility.
+
+🔗 [View SEO Audit](https://github.com/WajihaTahir-dev/seo-website-audit)
 
 ---
 
