@@ -2,16 +2,23 @@
 
 ### 🚀 Digital Marketer | SEO Specialist | Web Developer
 
-I’m passionate about SEO, web development, WordPress, and digital marketing. I enjoy building user-friendly websites, improving search visibility, optimizing website performance, and helping businesses grow online.
+I’m passionate about building user-friendly websites, improving search visibility, optimizing website performance, and helping businesses establish a stronger online presence.
+
+---
 
 ## 👩‍💻 About Me
 
-* 🔍 SEO & Technical SEO
+I work across **SEO, WordPress, web development, and digital marketing**, combining technical knowledge with creative problem-solving to build and optimize websites.
+
+* 🔍 Search Engine Optimization
+* ⚙️ Technical SEO
 * 🌐 WordPress Development
 * 💻 Web Development
 * 📈 Digital Marketing
 * ✍️ SEO Content Optimization
 * ⚡ Website Performance Optimization
+
+---
 
 ## 🛠️ Skills & Technologies
 
@@ -20,7 +27,7 @@ I’m passionate about SEO, web development, WordPress, and digital marketing. I
 ![SEO](https://img.shields.io/badge/SEO-Optimization-blue)
 ![Technical SEO](https://img.shields.io/badge/Technical_SEO-Skills-green)
 ![Digital Marketing](https://img.shields.io/badge/Digital_Marketing-Strategy-orange)
-![Content SEO](https://img.shields.io/badge/Content-SEO-purple)
+![Content SEO](https://img.shields.io/badge/Content_SEO-Optimization-purple)
 
 ### 💻 Web Development
 
@@ -29,36 +36,50 @@ I’m passionate about SEO, web development, WordPress, and digital marketing. I
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript\&logoColor=black)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress\&logoColor=white)
 
+---
+
 ## 🚀 What I Do
 
 * Build and optimize WordPress websites
-* Improve website SEO and search visibility
-* Perform technical SEO audits
-* Optimize website content
-* Improve website performance
-* Develop digital marketing strategies
+* Improve website search visibility
+* Perform technical and on-page SEO
+* Optimize website content and structure
+* Improve website speed and performance
+* Develop SEO-focused digital strategies
+
+---
 
 ## 📂 Featured Projects
 
-🔎 **SEO & Website Audits**
-Technical and on-page SEO projects focused on improving website visibility and performance.
+### 🔎 SEO & Website Optimization
 
-🌐 **WordPress Websites**
-User-friendly and SEO-focused WordPress website projects.
+Practical projects focused on technical SEO, on-page optimization, website performance, and search visibility.
 
-⚡ **Website Performance**
-Projects focused on improving loading speed, Core Web Vitals, and overall website performance.
+### 🌐 WordPress Website Projects
 
-✍️ **SEO Content Optimization**
-Search-friendly content and on-page optimization projects.
+Responsive and user-friendly WordPress projects with a focus on SEO, performance, and usability.
+
+### 📈 Digital Marketing
+
+Projects focused on content optimization, online visibility, and digital growth strategies.
+
+---
+
+## ⚡ Areas of Focus
+
+**SEO** • **WordPress** • **Web Development** • **Technical SEO** • **Digital Marketing** • **Website Performance**
+
+---
 
 ## 🌱 Currently Learning
 
 Advanced SEO techniques, modern web development, website performance optimization, and emerging digital technologies.
 
+---
+
 ## 🤝 Let's Connect
 
-I'm always interested in learning, collaborating, and working on exciting web, SEO, and digital marketing projects.
+I'm always interested in learning, collaborating, and working on interesting projects related to SEO, web development, WordPress, and digital marketing.
 
 ---
 
