@@ -1,92 +1,190 @@
-# 👋 Hi, I'm Wajiha Tahir
+<h1 align="center">Hi 👋, I'm Wajiha Tahir</h1>
 
-### 🚀 Digital Marketer | SEO Specialist | Web Developer
+<h3 align="center">Web Developer | SEO Specialist | Digital Marketer</h3>
 
-I’m passionate about building user-friendly websites, improving search visibility, optimizing website performance, and helping businesses establish a stronger online presence.
+<p align="center">
+  I build user-friendly, SEO-optimized websites and help businesses improve their
+  search visibility, website performance, and online presence.
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I work across **SEO, WordPress, web development, and digital marketing**, combining technical knowledge with creative problem-solving to build and optimize websites.
+I'm a Web Developer, SEO Specialist, and Digital Marketer focused on building and optimizing websites for better performance, usability, and search visibility.
 
-- 🔍 Search Engine Optimization
+My work combines **website development, WordPress, technical SEO, on-page SEO, content optimization, and digital marketing** to create websites that are both user-friendly and search-engine friendly.
+
+- 🌐 Building and customizing websites
+- 🔍 Performing SEO audits and keyword research
+- 📈 Improving on-page and technical SEO
+- 🛍️ Creating and optimizing product pages
+- 🖼️ Optimizing images for SEO and performance
+- ✍️ Writing SEO-friendly content
+- ⚡ Improving website performance and PageSpeed
+- 🔗 Working on off-page SEO, guest posting, and link building
+
+---
+
+## 🛠️ My Skills & Services
+
+### 🌐 Web Development
+
+- Website Development
+- WordPress Development
+- Elementor
+- WooCommerce
+- WoodMart Theme
+- Homepage Development
+- Landing Page Development
+- Product Page Development
+- Product Uploading
+- Website Customization
+
+### 🔍 SEO
+
+- Keyword Research
+- On-Page SEO
+- Technical SEO
+- Off-Page SEO
+- SEO Audits
+- Image SEO
+- SEO Content Writing
+- Guest Posting
+- Link Building
+- Website Optimization
+
+### 📊 Digital Marketing
+
+- Search Engine Optimization
+- Content Optimization
+- Website Performance Optimization
+- Search Visibility Improvement
+- Website Audit & Optimization
+
+---
+
+## 🧰 Tools & Technologies
+
+### SEO & Analytics Tools
+
+<p>
+  <img src="https://img.shields.io/badge/SEMrush-FF642D?style=for-the-badge&logo=semrush&logoColor=white" alt="SEMrush"/>
+  <img src="https://img.shields.io/badge/Screaming%20Frog-4CAF50?style=for-the-badge&logoColor=white" alt="Screaming Frog"/>
+  <img src="https://img.shields.io/badge/Google%20Search%20Console-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Search Console"/>
+  <img src="https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics"/>
+  <img src="https://img.shields.io/badge/PageSpeed%20Insights-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="PageSpeed Insights"/>
+  <img src="https://img.shields.io/badge/Rank%20Math-0B5FFF?style=for-the-badge&logoColor=white" alt="Rank Math"/>
+</p>
+
+### WordPress & Web
+
+<p>
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress"/>
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor"/>
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce"/>
+</p>
+
+---
+
+## 🚀 Featured Project
+
+### 🛒 AIS Cookware
+
+**Website:**  
+https://dev-ais-cookware.pantheonsite.io/
+
+AIS Cookware is an e-commerce website project where I worked on website development, product presentation, and SEO optimization.
+
+### What I Worked On
+
+- 🛍️ Aluminium product listing
+- 🖥️ Landing page development
+- 🖼️ Image SEO optimization
+- 🔍 Keyword research using SEMrush
+- 📄 On-Page SEO
 - ⚙️ Technical SEO
-- 🌐 WordPress Development
-- 💻 Web Development
-- 📈 Digital Marketing
-- ✍️ SEO Content Optimization
-- ⚡ Website Performance Optimization
+- 🔗 Off-Page SEO
+- ✍️ SEO content writing
+- 🐸 Technical issue identification using Screaming Frog
+- ⚡ Website performance optimization using PageSpeed Insights
+- 📊 Website monitoring and analysis using Google Search Console
+- 🎨 Website customization using Elementor
+
+### Tools Used
+
+`WordPress` `Elementor` `SEMrush` `Screaming Frog` `PageSpeed Insights` `Google Search Console`
 
 ---
 
-## 🛠️ Skills & Technologies
+## 📈 What I Can Help Your Business With
 
-### 🔍 SEO & Digital Marketing
+If you need help improving your website and online visibility, I can help with:
 
-![SEO](https://img.shields.io/badge/SEO-Optimization-blue)
-![Technical SEO](https://img.shields.io/badge/Technical_SEO-Skills-green)
-![Digital Marketing](https://img.shields.io/badge/Digital_Marketing-Strategy-orange)
-![Content SEO](https://img.shields.io/badge/Content_SEO-Optimization-purple)
-
-### 💻 Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
-
----
-
-## 🚀 What I Do
-
-- Build and optimize WordPress websites
-- Improve website search visibility
-- Perform technical and on-page SEO
-- Optimize website content and structure
-- Improve website speed and performance
-- Develop SEO-focused digital strategies
+| Service | What I Can Do |
+|---|---|
+| 🌐 Website Development | Build and customize user-friendly websites |
+| 🛍️ E-commerce | Create and optimize product pages and listings |
+| 🔍 SEO | Improve website structure and search visibility |
+| ⚙️ Technical SEO | Identify and fix technical SEO issues |
+| 📄 On-Page SEO | Optimize titles, headings, content, URLs and internal links |
+| 🔑 Keyword Research | Find relevant keywords using SEMrush |
+| 🖼️ Image SEO | Optimize images for SEO, speed and UX |
+| ✍️ SEO Content | Create user-focused, search-friendly content |
+| 🔗 Off-Page SEO | Build relevant backlink opportunities |
+| 📊 SEO Audits | Identify SEO problems and optimization opportunities |
 
 ---
 
-## 📂 Featured Projects
+## 🎯 My Approach
 
-### 🔎 SEO Portfolio
+I focus on creating websites that are:
 
-A collection of practical SEO projects covering technical SEO, on-page optimization, website performance, and search visibility.
+- ✅ User-friendly
+- ✅ SEO-friendly
+- ✅ Well-structured
+- ✅ Performance-focused
+- ✅ Mobile-friendly
+- ✅ Easy to navigate
+- ✅ Optimized for search visibility
 
-🔗 [View SEO Portfolio](https://github.com/WajihaTahir-dev/wajiha-seo-portfolio)
-
-### 🌐 WordPress Website Project
-
-A responsive WordPress website project focused on SEO optimization, performance, usability, and user-friendly design.
-
-🔗 [View WordPress Project](https://github.com/WajihaTahir-dev/wordpress-website-project)
-
-### 📊 SEO Website Audit
-
-A practical SEO audit project covering technical SEO, on-page optimization, website performance, and search visibility.
-
-🔗 [View SEO Audit](https://github.com/WajihaTahir-dev/seo-website-audit)
+My goal is not just to build a website, but to help create a stronger **online presence for businesses**.
 
 ---
 
-## ⚡ Areas of Focus
+## 💼 Why Work With Me?
 
-**SEO** • **WordPress** • **Web Development** • **Technical SEO** • **Digital Marketing** • **Website Performance**
-
----
-
-## 🌱 Currently Learning
-
-Advanced SEO techniques, modern web development, website performance optimization, and emerging digital technologies.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in learning, collaborating, and working on interesting projects related to SEO, web development, WordPress, and digital marketing.
+- 🎯 Business-focused approach
+- 🔍 Strong focus on SEO
+- 🛠️ Practical experience with WordPress websites
+- 📊 Experience with professional SEO tools
+- ⚡ Focus on website performance
+- 🧩 Combination of Web Development + SEO + Digital Marketing
+- 📚 Continuously improving my skills and learning new techniques
 
 ---
 
-⭐ **Thanks for visiting my profile!**
+## 📂 Portfolio
+
+🌐 **Portfolio Website:**  
+https://dev-fabrique-pk.pantheonsite.io/
+
+🛒 **AIS Cookware Project:**  
+https://dev-ais-cookware.pantheonsite.io/
+
+---
+
+## 📬 Let's Connect
+
+I'm always interested in learning, collaborating, and working on interesting projects related to **Web Development, SEO, WordPress, and Digital Marketing**.
+
+📧 **Email:** jiaranajiarana42@gmail.com
+
+🌐 **Portfolio:**  
+https://dev-fabrique-pk.pantheonsite.io/
+
+---
+
+<p align="center">
+  <b>Thanks for visiting my profile! 🚀</b>
+</p>
